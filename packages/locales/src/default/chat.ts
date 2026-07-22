@@ -492,10 +492,10 @@ export default {
   'input.inputCompletionError.title': 'Input suggestions paused',
   'input.modelUnavailable':
     'The current model is no longer available. Choose another model to continue.',
-  'input.viewOnlyAgent':
-    'You have view-only access to this agent, so messages cannot be sent. Ask the creator or a workspace owner for access.',
-  'input.viewOnlyGroup':
-    'You have view-only access to this group, so messages cannot be sent. Ask the creator or a workspace owner for access.',
+  'input.useOnlyAgent': 'You can use this agent, but not edit it',
+  'input.useOnlyGroup': 'You can use this group, but not edit it',
+  'input.viewOnlyAgent': 'You can only view this agent',
+  'input.viewOnlyGroup': 'You can only view this group',
   'input.heteroPlus.tooltip': 'Formatting and scheduling',
   'input.more': 'More',
   'input.schedule.cancel': 'Cancel',
